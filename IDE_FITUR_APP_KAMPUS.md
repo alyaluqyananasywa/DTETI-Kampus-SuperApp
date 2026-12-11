@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Janji temu dengan dosen
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mengajukan jadwal janji temu dengan dosen untuk keperluan akademik
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI 
+* **Value Proposition:** Meningkatkan efisiensi waktu baik bagi mahasiswa dan dosen
+* **Diajukan oleh:** 545645
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
